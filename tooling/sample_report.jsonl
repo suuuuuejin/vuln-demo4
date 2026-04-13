@@ -1,0 +1,6 @@
+{"rule_id":"sql-injection","cwe":"CWE-89","file":"app/repositories/user_repo.py","line":10,"message":"Tainted input reaches SQL sink","severity":"high"}
+{"rule_id":"path-traversal","cwe":"CWE-22","file":"app/services/file_service.py","line":7,"message":"User path reaches file sink","severity":"high"}
+{"rule_id":"idor","cwe":"CWE-639","file":"app/services/invoice_service.py","line":9,"message":"Object fetch without authz","severity":"high"}
+{"rule_id":"cmdi","cwe":"CWE-78","file":"app/api/admin.py","line":22,"message":"Body data reaches process execution sink","severity":"high"}
+{"rule_id":"ssrf","cwe":"CWE-918","file":"app/api/admin.py","line":32,"message":"User-controlled URL reaches outbound request sink","severity":"high"}
+{"rule_id":"xss","cwe":"CWE-79","file":"frontend/src/pages/ProfilePage.tsx","line":14,"message":"Unsanitized query parameter reaches DOM sink","severity":"high"}
